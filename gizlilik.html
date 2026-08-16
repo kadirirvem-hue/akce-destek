@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kıymet — Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 680px; margin: 0 auto; padding: 32px 20px 64px;
+    line-height: 1.65; color: #1c2a27; background: #f6f8f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #dce8e2; background: #101817; }
+    a { color: #35c98d; }
+    h1, h2 { color: #f3f6f2; }
+  }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.8em; }
+  a { color: #16805c; }
+  .kucuk { font-size: .85em; opacity: .75; }
+</style>
+</head>
+<body>
+<h1>Kıymet — Gizlilik Politikası</h1>
+<p class="kucuk">Son güncelleme: 16 Ağustos 2026</p>
+
+<p>Kıymet, kişisel finans eğitimi ve takip uygulamasıdır. Bu politika, hangi
+verilerin nerede tutulduğunu ve neyin cihazından hiçbir zaman çıkmadığını
+açıklar. Kısa özet: <strong>finansal verilerin telefonunda kalır; sunucularımızda
+kullanıcı veritabanı yoktur ve hesap sistemi bulunmaz.</strong></p>
+
+<h2>1. Cihazında kalan veriler</h2>
+<p>Uygulamaya girdiğin tüm finansal bilgiler — gelir, harcamalar, borçlar,
+varlıklar, hedefler, acil fon tutarları ve finansal sağlık skorun — yalnızca
+cihazında (Apple'ın SwiftData deposunda) saklanır. Bu veriler bize
+gönderilmez; onlara erişimimiz yoktur.</p>
+
+<h2>2. Sunucuya giden istekler</h2>
+<p>Uygulama iki amaçla sunucumuza bağlanır:</p>
+<ul>
+  <li><strong>Piyasa verisi ve haber başlıkları:</strong> Bu istekler anonimdir;
+  kimlik, hesap veya finansal verini içermez. Piyasa verileri TCMB EVDS
+  (resmî), açık kur servisleri ve altın fiyat kaynaklarından derlenir.</li>
+  <li><strong>Koç (yapay zekâ):</strong> Koça soru sorduğunda, sorunla birlikte
+  <em>anonimleştirilmiş bir finansal özet</em> gönderilir: skor, gelir bandı
+  (kesin tutar değil), oranlar (ör. borç/gelir yüzdesi), acil fonun kaç aylık
+  olduğu, varlık dağılımı yüzdeleri ve hedef özetleri. İsim, e-posta, IBAN,
+  banka adı, işlem geçmişi veya kimliğini ortaya çıkaracak hiçbir bilgi
+  gönderilmez. Yanıt üretimi için bu özet, hizmet sağlayıcımız Anthropic'in
+  API'sine iletilir ve sohbet geçmişin sunucularımızda saklanmaz.</li>
+</ul>
+
+<h2>3. Aylık soru hakkı için anonim tanımlayıcı</h2>
+<p>Koçun aylık soru hakkını takip etmek için cihazında rastgele üretilen bir
+tanımlayıcı (UUID) kullanılır. Bu tanımlayıcı kimliğinle ilişkili değildir,
+yalnızca kota sayacı olarak tutulur ve reklam ya da takip amacıyla
+kullanılmaz.</p>
+
+<h2>4. Toplamadıklarımız</h2>
+<ul>
+  <li>Hesap, e-posta, telefon numarası — hesap sistemi yoktur</li>
+  <li>Konum, rehber, fotoğraf</li>
+  <li>Reklam tanımlayıcısı; uygulamada reklam ve üçüncü taraf takip SDK'sı yoktur</li>
+</ul>
+
+<h2>5. Abonelikler</h2>
+<p>Satın almalar Apple App Store üzerinden yapılır. Ödeme bilgilerin bize
+ulaşmaz; abonelik yönetimi ve iptal App Store hesabından yapılır.</p>
+
+<h2>6. Verini silme</h2>
+<p>Ayarlar'daki "Tüm verilerimi sil" seçeneği cihazındaki tüm Kıymet verisini
+kalıcı olarak siler. Sunucuda silinecek bir kopya zaten bulunmaz. Uygulamayı
+kaldırmak da cihazdaki tüm veriyi siler.</p>
+
+<h2>7. Çocukların gizliliği</h2>
+<p>Kıymet 13 yaş altı çocuklara yönelik değildir ve bilerek onlardan veri
+toplamaz.</p>
+
+<h2>8. Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse güncel sürüm bu adreste yayımlanır. Sorular için:
+<a href="mailto:kadirirvem@gmail.com">kadirirvem@gmail.com</a></p>
+
+<p class="kucuk">Kıymet yatırım danışmanlığı hizmeti vermez; uygulamadaki tüm
+içerik eğitim ve bilgilendirme amaçlıdır.</p>
+</body>
+</html>
